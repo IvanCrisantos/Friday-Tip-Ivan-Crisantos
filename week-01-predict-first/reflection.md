@@ -4,7 +4,7 @@
 **Date:** Friday 12/4
 **Breakout partner(s), first names:**
 
-Most of this gets done in class. Finish sections 1–7 before you leave, and section 8 before Friday 12/18.
+Most of this gets done in class. Finish it before you leave.
 
 ## 1. The goal in my own words
 
@@ -55,16 +55,13 @@ Which TIP habit helped you today? (For example: `# Prediction / # Actual / # Exp
 
 ## 7. Self-check
 
-Using the 1 / 3 / 5 descriptions from today, how would Yoodli score you right now? Why?
+How would Yoodli score your **Traces & Predicts** right now?
+
+| Score | What Yoodli hears |
+|---|---|
+| 1 | Explains only after being told the result, or guesses |
+| 3 | Predicts the normal path but misses a crash or an edge case |
+| 5 | Predicts the exact output, including crashes and error types, traces line by line and explains why |
 
 **My score (1–5):**
 **Why:**
-
-## 8. Before Friday 12/18
-
-- [ ] I took the Mod 2 practice Yoodli (Boro Bikes)
-- [ ] I added two phrases to `my-interview-playbook.md`
-
-What did the practice Yoodli show you about how you predict and explain?
-
->
