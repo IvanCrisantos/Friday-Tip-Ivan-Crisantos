@@ -1,6 +1,6 @@
 # FA26 SWE Friday TIP Interview Prep Sessions
 
-Every Friday we take **one goal that Yoodli scores on your SWE assessments**, break it into its pieces, and practice it out loud together. You'll diagnose a weak answer as a class, practice together as a whole class, and then practice in pairs or trios with a feedback checklist.
+Every Friday we take **one goal that Yoodli scores on your SWE assessments** (and a skill you will need for interviews), break it into its pieces, and practice it out loud together. You'll diagnose a weak answer as a class, practice together as a whole class, and then practice in pairs or trios with a feedback checklist.
 
 Each week you'll fill in that week's `reflection.md` in this repo to reflect on your interview skills: how your answers sounded, the feedback you got and gave, how Yoodli would score you, and what you'll practice next. Most of it gets done in class.
 
