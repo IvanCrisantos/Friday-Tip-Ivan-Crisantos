@@ -26,7 +26,7 @@ Yoodli scores **Traces & Predicts** as part of Python Fundamentals Reasoning. In
 
 ## 3. Feedback I received
 
-Copy what your observer or interviewer said, using the [feedback checklist](feedback-checklist.md#observer-checklist).
+Write down the glow and grow you got from your observer (or your interviewer, in a pair). They used the [feedback checklist](feedback-checklist.md#observer-checklist).
 
 - **Glow** (You were strongest when…):
 - **Grow** (Next time, try…):
