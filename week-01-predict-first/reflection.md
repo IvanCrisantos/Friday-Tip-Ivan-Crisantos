@@ -47,21 +47,7 @@ Check the move you skip most, then write one thing you'll do about it.
 
 >
 
-## 6. Habits from TIP
-
-You practiced these habits in your TIP sessions. Check each one you used today.
-
-- [ ] **Predict, then check:** I said what the code would print before running it (like the `# Prediction:` / `# Actual:` / `# Explanation:` lines).
-- [ ] **Trace:** I tracked what each variable holds, line by line.
-- [ ] **Find where it broke:** I asked, "Where was the value last right?"
-- [ ] **Test the edges:** I tried a value right at a limit, like a score of 70 when the cutoff is 70.
-- [ ] **In and out:** I named what goes into the code and what comes out before reading the details.
-
-Pick one you checked. Which exhibit did you use it on, and what did you say?
-
->
-
-## 7. Self-check
+## 6. Self-check
 
 How would Yoodli score your **Traces & Predicts** right now?
 
