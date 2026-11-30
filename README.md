@@ -6,7 +6,7 @@ Every Friday we take **one goal that Yoodli scores on your SWE assessments**, br
 
 | Week | Date | Goal we practice | Folder |
 |---|---|---|---|
-| 1 | Fri 12/4 | Predict Before You Explain (finding bugs, predicting and testing code you haven't seen) | [week-01-predict-first](week-01-predict-first/) |
+| 1 | Fri 12/4 | Python Fundamentals Reasoning: Traces & Predicts | [week-01-predict-first](week-01-predict-first/) |
 
 New weeks are added here each Friday. See "Every Friday" below to pull them into your copy.
 

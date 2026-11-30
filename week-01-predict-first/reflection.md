@@ -1,4 +1,4 @@
-# Week 1 Reflection: Predict Before You Explain
+# Week 1 Reflection: Python Fundamentals Reasoning: Traces & Predicts
 
 **Name:**
 **Date:** Friday 12/4
@@ -8,7 +8,7 @@ Most of this gets done in class. Finish sections 1–7 before you leave, and sec
 
 ## 1. The goal in my own words
 
-On the Mod 2 assessment, Yoodli scores **Finds Bugs, Predicts & Tests**. In one or two sentences, what does a 5 sound like?
+Yoodli scores **Traces & Predicts** as part of Python Fundamentals Reasoning. In one or two sentences, what does a 5 sound like?
 
 >
 

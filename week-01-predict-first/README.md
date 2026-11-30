@@ -1,4 +1,6 @@
-# Week 1: Predict Before You Explain
+# Week 1: Python Fundamentals Reasoning: Traces & Predicts
+
+*Predict Before You Explain*
 
 **Friday 12/4 · 60 minutes** · Slides: [Week01_Predict_Before_You_Explain.pdf](Week01_Predict_Before_You_Explain.pdf)
 
@@ -8,16 +10,26 @@ On the Mod 1 assessment, reading code you hadn't seen was where most points slip
 
 ## What Yoodli scores
 
-| Assessment | Yoodli goal | The piece we practice today |
-|---|---|---|
-| Mod 1 | Python Fundamentals Reasoning | **Traces & Predicts** |
-| Mod 2 | OOP & System Design Reasoning | **Finds Bugs, Predicts & Tests** |
+**Python Fundamentals Reasoning** (the Mod 1 rubric) has six sub-goals. Today we practice the highlighted one.
+
+| Sub-goal | What a 5 sounds like |
+|---|---|
+| Data, Types & Input | `input()` returns a string |
+| Control Flow | Only the first true branch runs |
+| Functions & Scope | No return gives back `None` |
+| Lists & Dictionaries | Two names can share one list |
+| Program Organization & Testing | pytest tests at the edges |
+| **Traces & Predicts (today)** | **Exact output and errors, line by line** |
+
+**Today's focus: Traces & Predicts**
 
 | Score | What Yoodli hears |
 |---|---|
 | 1 | Explains only after being told the result, or guesses |
-| 3 | Predicts the normal path but misses a crash, a `None` or a silent wrong answer, or finds the bug only after a hint |
-| 5 | Finds the bug with no hint, predicts the exact output including error types, traces line by line and names a test that proves the fix |
+| 3 | Predicts the normal path but misses a crash or an edge case |
+| 5 | Predicts the exact output, including crashes and error types, traces line by line and explains why |
+
+On the Mod 2 assessment (12/18), this becomes **Finds Bugs, Predicts & Tests** inside OOP & System Design Reasoning: find the bug without a hint, and name a test that proves the fix.
 
 This habit also moves two more goals on your assessment:
 - **Answer Key** checks your predictions and fixes against the key.
