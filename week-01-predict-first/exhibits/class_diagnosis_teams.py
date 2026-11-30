@@ -1,5 +1,3 @@
-# Don't run this until you've said your prediction out loud.
-
 class Team:
     def __init__(self, name, players):
         self.name = name
@@ -11,6 +9,7 @@ blue = Team("Blue", starters)
 red.players.append("Cruz")
 print(blue.players)
 
+# Say your prediction out loud before you run this.
 # Prediction:
 # Actual:
 # Explanation:

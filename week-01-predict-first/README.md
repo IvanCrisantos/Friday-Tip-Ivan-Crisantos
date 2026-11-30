@@ -52,17 +52,19 @@ If your trace shows your prediction was wrong, say so and update it. That's a st
 ## Today
 
 1. **Diagnose together:** [exhibits/class_diagnosis_teams.py](exhibits/class_diagnosis_teams.py)
-2. **Hot seat:** [exhibits/hot_seat_checkout.py](exhibits/hot_seat_checkout.py)
-3. **Breakout rounds** in trios, using [feedback-checklist.md](feedback-checklist.md):
+2. **Whole class practice:** [exhibits/hot_seat_checkout.py](exhibits/hot_seat_checkout.py)
+3. **Model round, whole class:** [exhibits/class_model_grade.py](exhibits/class_model_grade.py)
+4. **Breakout rounds** in pairs or trios, using [feedback-checklist.md](feedback-checklist.md). One round = read, walk through, follow-ups, feedback, switch (about 6 minutes):
 
    | Round | Exhibit |
    |---|---|
    | 1 | [exhibits/exhibit_a_count_passing.py](exhibits/exhibit_a_count_passing.py) |
    | 2 | [exhibits/exhibit_b_tally.py](exhibits/exhibit_b_tally.py) |
-   | 3 | [exhibits/exhibit_c_lockers.py](exhibits/exhibit_c_lockers.py) |
+   | Trios with time left | [exhibits/exhibit_c_lockers.py](exhibits/exhibit_c_lockers.py) |
 
-   Rotate roles every round: candidate, interviewer, observer. The candidate doesn't run the code until the round is over. Then run it together and fill in the `# Actual:` line.
-4. **Reflect:** fill in [reflection.md](reflection.md), then push.
+   Switch roles every round. The candidate doesn't run the code until the round is over. Then run it together and fill in the `# Actual:` line.
+5. **Share out** back in the main room.
+6. **Reflect:** fill in [reflection.md](reflection.md), push, and submit your repo link in the LMS.
 
 ## You've practiced this in TIP
 

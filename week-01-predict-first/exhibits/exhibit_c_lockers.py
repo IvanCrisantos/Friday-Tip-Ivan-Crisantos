@@ -1,5 +1,3 @@
-# Don't run this until you've said your prediction out loud.
-
 class Locker:
     def __init__(self, number):
         self.number = number
@@ -18,6 +16,7 @@ lockers = [Locker(1), Locker(2)]
 print(open_all(lockers, "1234"))
 print(lockers[1].is_open)
 
+# Say your prediction out loud before you run this.
 # Prediction:
 # Actual:
 # Explanation:

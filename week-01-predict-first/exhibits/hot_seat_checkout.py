@@ -1,5 +1,3 @@
-# Don't run this until you've said your prediction out loud.
-
 def apply_discount(price, percent):
     if percent > 50:
         print("Too big")
@@ -15,6 +13,7 @@ def checkout(prices, percent):
 print(checkout([20, 40], 10))
 print(checkout([20, 40], 60))
 
+# Say your prediction out loud before you run this.
 # Prediction:
 # Actual:
 # Explanation:

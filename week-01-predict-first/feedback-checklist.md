@@ -1,12 +1,15 @@
 # Week 1 Feedback Checklist
 
-## Roles (rotate every round)
+## Roles (switch every round)
+
+You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with time left do a third round with Exhibit C.
 
 | Role | Your job |
 |---|---|
 | **Candidate** | Walk through the exhibit with the five steps. Predict before you explain. Don't run the code. |
 | **Interviewer** | Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and start it with "This is a hint, and it's noted." |
-| **Observer** | Keep time (about 5 minutes), tick the checklist, then give one glow and one grow. |
+| **Observer (trios)** | Keep time (about 6 minutes), tick the checklist, then give one glow and one grow. |
+| **In a pair** | The interviewer also keeps time, ticks the checklist and gives the glow and grow. |
 
 ## Interviewer's questions (in order, one at a time)
 

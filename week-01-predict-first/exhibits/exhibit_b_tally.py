@@ -1,5 +1,3 @@
-# Don't run this until you've said your prediction out loud.
-
 def tally(votes):
     counts = {}
     for vote in votes:
@@ -10,6 +8,7 @@ def tally(votes):
 result = tally(["Ana", "ben ", "Ana", "Ben"])
 print(result["Ben"])
 
+# Say your prediction out loud before you run this.
 # Prediction:
 # Actual:
 # Explanation:

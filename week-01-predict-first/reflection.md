@@ -2,7 +2,7 @@
 
 **Name:**
 **Date:** Friday 12/4
-**Trio (first names):**
+**Breakout partner(s), first names:**
 
 Most of this gets done in class. Finish sections 1–7 before you leave, and section 8 before Friday 12/18.
 
