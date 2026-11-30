@@ -5,7 +5,7 @@
 - **Predict before you run anything.** Say your prediction out loud first, then write it on the `# Prediction:` line.
 - **The candidate doesn't run the code** until the round is over. Then run it together and fill in `# Actual:` and `# Explanation:`.
 - **Line numbers match the slides.** The comment lines are at the bottom of each file so the code starts on line 1.
-- **Stuck?** Say what you know and your best guess. If you stall twice, the interviewer gives a hint and says "This is a hint, and it's noted."
+- **Stuck?** Say what you know and your best guess. If you stall twice, the interviewer gives a hint and says so: "I'm giving you a hint: …"
 
 ## The files, in the order we use them
 

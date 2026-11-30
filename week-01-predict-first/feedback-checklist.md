@@ -7,7 +7,7 @@ You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with
 | Role | Your job |
 |---|---|
 | **Candidate** | Answer the question asked, leading with the move it calls for (for "What does it print?", predict first). Don't run the code. |
-| **Interviewer** | Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and start it with "This is a hint, and it's noted." |
+| **Interviewer** | Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and say so: "I'm giving you a hint: …" Interviewers note how much support you need, and the goal is to need none. |
 | **Observer (trios)** | Keep time (about 6 minutes), tick the checklist, then give one glow and one grow. |
 | **In a pair** | The interviewer also keeps time, ticks the checklist and gives the glow and grow. |
 
@@ -20,12 +20,12 @@ You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with
 5. "How would you fix it?"
 6. "What test would prove your fix works?"
 
-These are follow-ups, not hints. A hint gives information that points toward the answer. A good hint points to a line or a value, never the answer: "This is a hint, and it's noted. What does that variable hold after the first pass?"
+These are follow-ups, not hints. A hint gives information that points toward the answer. A good hint points to a line or a value, never the answer: "I'm giving you a hint: what does that variable hold after the first pass?"
 
 ## Observer checklist
 
 - [ ] Said what the code is for in one sentence
-- [ ] Said "I expect ___" before explaining
+- [ ] Said "I expect ___" before walking through the lines
 - [ ] Gave the exact output, including any error type
 - [ ] Traced line by line, naming values
 - [ ] Named the bug's line and cause
