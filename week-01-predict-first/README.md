@@ -55,10 +55,12 @@ If your trace shows your prediction was wrong, say so and update it. That's a st
 
 ## Today
 
+All the code is in [exhibits/](exhibits/). Its README lists the files in the order we use them.
+
 1. **Diagnose together:** [exhibits/class_diagnosis_teams.py](exhibits/class_diagnosis_teams.py)
-2. **Whole class practice:** [exhibits/hot_seat_checkout.py](exhibits/hot_seat_checkout.py)
+2. **Whole class practice:** [exhibits/class_practice_checkout.py](exhibits/class_practice_checkout.py)
 3. **Model round, whole class:** [exhibits/class_model_grade.py](exhibits/class_model_grade.py)
-4. **Breakout rounds** in pairs or trios, using [feedback-checklist.md](feedback-checklist.md). One round = read, walk through, follow-ups, feedback, switch (about 6 minutes):
+4. **Breakout rounds** in pairs or trios, using [feedback-checklist.md](feedback-checklist.md). One round = silent read, walk through, follow-ups, feedback, switch (about 6 minutes):
 
    | Round | Exhibit |
    |---|---|
@@ -72,11 +74,11 @@ If your trace shows your prediction was wrong, say so and update it. That's a st
 
 ## You've practiced this in TIP
 
-| TIP session | Habit | Step |
+| TIP session | Habit | Move |
 |---|---|---|
 | tip-1-1, tip-1-5 | `# Prediction / # Actual / # Explanation`; "If I try this, I expect… / That tells me…" | Predict |
 | tip-1-5, tip-1-7, tip-1-8 | Trace tables and `# Rule:`; "Where was it last right?" | Trace |
-| tip-1-6 string fluency | Reviewing a teammate's buggy helpers | Fix |
+| tip-1-6 string fluency | Reviewing a teammate's buggy helpers | Find & fix |
 | tip-1-4 | Test the edges: one value just inside, one just outside | Test |
 | tip-1-9 | "Hold on": what goes in, and what comes out | Read |
 
