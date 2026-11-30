@@ -39,7 +39,7 @@ New weeks are added here each Friday. See "Every Friday" below to pull them into
    git commit -m "Week 1 reflection"
    git push
    ```
-5. Submit your repo link where your instructor tells you.
+5. Submit your repo link in the LMS.
 
 **Only edit your `reflection.md` files and `my-interview-playbook.md`.** The template never changes those after a week is released, so pulling new weeks won't cause merge conflicts.
 
