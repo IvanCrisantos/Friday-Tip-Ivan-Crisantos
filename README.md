@@ -51,7 +51,7 @@ A new week folder is added here each Friday. See [Get the new week](#get-the-new
 3. Commit and push:
    ```bash
    git add .
-   git commit -m "Week 1 reflection"
+   git commit -m "Week <number> reflection"
    git push
    ```
 
@@ -69,4 +69,4 @@ A new week folder is added here each Friday. See [Get the new week](#get-the-new
 
 ## How Friday TIP connects to your TIP sessions
 
-Your TIP sessions (tip-1-1 to tip-1-9) build the habits: predicting before you run, tracing, testing the edges, and planning what goes in and what comes out. Friday TIP practices saying those habits **out loud, to an interviewer**, the way Yoodli scores them on your assessments.
+Your TIP sessions build the habits, like predicting before you run, tracing, testing the edges, and planning what goes in and what comes out. Friday TIP practices saying those habits **out loud, to an interviewer**, the way Yoodli scores them on your assessments. Each week's README names the TIP habits that week builds on.
