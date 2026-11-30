@@ -62,7 +62,7 @@ A new week folder is added here each Friday. See [Get the new week](#get-the-new
 ## How we practice
 
 - **A wrong prediction is data, not failure.** Say it out loud anyway.
-- **Feedback names the behavior, not the person.** "You said 'I expect 2' before walking through the lines, and it was easy to follow" helps. "That was confusing" doesn't.
+- **Feedback names the behavior, not the person.** "You said 'I expect 2' before walking through the lines, and it was easy to follow" helps your peer. "That was confusing" is not actionable feedback your classmate can use.
 - **One glow, one grow.** "You were strongest when you ___." / "Next time, try ___."
 - **Everyone takes a turn as the candidate.**
 - **What's said in practice stays in practice.**
