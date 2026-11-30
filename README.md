@@ -47,13 +47,17 @@ A new week folder is added here each Friday. See [Get the new week](#get-the-new
 ## Each week
 
 1. Fill in that week's `reflection.md`, most of it in class.
-2. Add what worked for you to [my-interview-playbook.md](my-interview-playbook.md).
+2. Add to [my-interview-playbook.md](my-interview-playbook.md): that week's framework, two phrases that worked for you, and one thing that helps when you're stuck.
 3. Commit and push:
    ```bash
    git add .
    git commit -m "Week <number> reflection"
    git push
    ```
+
+### Your interview playbook
+
+`my-interview-playbook.md` is your personal cheat sheet. Every week you add the framework, the phrases that worked for you, and what to do when you're stuck. By the end it's one page to read before any Yoodli assessment or real interview. The steps are at the top of the file.
 
 **Only edit your `reflection.md` files and `my-interview-playbook.md`.** The template never changes those after a week is released, so getting new weeks won't cause merge conflicts.
 

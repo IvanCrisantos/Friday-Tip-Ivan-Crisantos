@@ -70,7 +70,9 @@ All the code is in [exhibits/](exhibits/). Its README lists the files in the ord
 
    Switch roles every round. The candidate doesn't run the code until the round is over. Then run it together and fill in the `# Actual:` line.
 5. **Share out** back in the main room.
-6. **Reflect:** fill in [reflection.md](reflection.md), push, and submit your repo link in the LMS.
+6. **Reflect:** fill in [reflection.md](reflection.md).
+7. **Playbook:** in [../my-interview-playbook.md](../my-interview-playbook.md), add today's framework in your own words ("Match your first move to the question"), two phrases that worked for you, and one thing that helps when you're stuck.
+8. **Push** and submit your repo link in the LMS.
 
 ## You've practiced this in TIP
 
@@ -85,4 +87,3 @@ All the code is in [exhibits/](exhibits/). Its README lists the files in the ord
 ## Before Friday 12/18
 
 - Take the **Mod 2 practice Yoodli** (Boro Bikes). It uses the same rules as the graded assessment.
-- Add two phrases to [../my-interview-playbook.md](../my-interview-playbook.md).
