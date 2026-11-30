@@ -35,15 +35,19 @@ This habit also moves two more goals on your assessment:
 - **Answer Key** checks your predictions and fixes against the key.
 - **Hints Needed** drops with every hint. Reasoning out loud when you're stuck saves hints.
 
-## The framework: Predict-First Walkthrough
+## The framework: match your first move to the question
 
-| Step | What you say |
-|---|---|
-| 1. Read | What the code is for, in one sentence |
-| 2. Predict | "I expect ___": the exact output, including any error |
-| 3. Trace | Line by line, naming each value as it changes |
-| 4. Fix | The line, the cause and one fix |
-| 5. Test | "To prove the fix, I'd run ___ and expect ___" |
+These are five moves, not a checklist. The interviewer's question tells you which one to lead with. A full answer often uses several.
+
+| If they ask… | Lead with | What you say |
+|---|---|---|
+| "Explain this code to me" | **Read** | What the code is for, in one sentence, then the data structures it uses |
+| "What does it print or return?" | **Predict** | "I expect ___": the exact output, including any error, then why |
+| "Walk me through it" | **Trace** | Line by line, naming each value as it changes |
+| "What's the bug here?" | **Find & fix** | The line, the cause and one fix |
+| "How would you know it works?" | **Test** | "I'd run ___ and expect ___" |
+
+Today's exhibits all ask for the output, so lead with **Predict**, then trace to back it up.
 
 If your trace shows your prediction was wrong, say so and update it. That's a strong move.
 

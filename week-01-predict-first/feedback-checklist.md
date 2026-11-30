@@ -6,7 +6,7 @@ You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with
 
 | Role | Your job |
 |---|---|
-| **Candidate** | Walk through the exhibit with the five steps. Predict before you explain. Don't run the code. |
+| **Candidate** | Answer the question asked, leading with the move it calls for (for "What does it print?", predict first). Don't run the code. |
 | **Interviewer** | Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and start it with "This is a hint, and it's noted." |
 | **Observer (trios)** | Keep time (about 6 minutes), tick the checklist, then give one glow and one grow. |
 | **In a pair** | The interviewer also keeps time, ticks the checklist and gives the glow and grow. |
@@ -38,5 +38,5 @@ These are follow-ups, not hints. A hint gives information that points toward the
 
 - **Glow:** "You were strongest when you ___."
 - **Grow:** "Next time, try ___."
-- Point to a step (Read, Predict, Trace, Fix or Test) and quote their words when you can.
+- Point to a move (Read, Predict, Trace, Find & fix or Test) and quote their words when you can.
 - Name the behavior, not the person.

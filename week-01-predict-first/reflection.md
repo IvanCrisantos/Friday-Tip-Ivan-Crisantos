@@ -31,18 +31,18 @@ Yoodli scores **Traces & Predicts** as part of Python Fundamentals Reasoning. In
 
 ## 4. Feedback I gave
 
-One glow or grow I gave a classmate, and which step it was about (Read, Predict, Trace, Fix or Test):
+One glow or grow I gave a classmate, and which move it was about (Read, Predict, Trace, Find & fix or Test):
 
 >
 
-## 5. The step I skip
+## 5. The move I skip
 
-Check the step you skip most, then write one thing you'll do about it.
+Check the move you skip most, then write one thing you'll do about it.
 
 - [ ] Read
 - [ ] Predict
 - [ ] Trace
-- [ ] Fix
+- [ ] Find & fix
 - [ ] Test
 
 >

@@ -6,7 +6,7 @@ Your personal cheat sheet. Add to it every Friday: frameworks, phrases that work
 
 | Week | Framework | Steps | When I use it |
 |---|---|---|---|
-| 1 | Predict-First Walkthrough | Read → Predict → Trace → Fix → Test | Reading code I haven't seen |
+| 1 | Match your first move to the question | "Explain it" → Read · "What does it print?" → Predict · "Walk me through it" → Trace · "What's the bug?" → Find & fix · "How do you know it works?" → Test | Reading code I haven't seen |
 
 ## Phrases that work for me
 
