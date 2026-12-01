@@ -60,7 +60,7 @@ All the code is in [exhibits/](exhibits/). Its README lists the files in the ord
 1. **Diagnose together:** [exhibits/class_diagnosis_teams.py](exhibits/class_diagnosis_teams.py)
 2. **Whole class practice:** [exhibits/class_practice_checkout.py](exhibits/class_practice_checkout.py)
 3. **Model round, whole class:** [exhibits/class_model_grade.py](exhibits/class_model_grade.py)
-4. **Breakout rounds** in pairs or trios, using [feedback-checklist.md](feedback-checklist.md). One round = silent read, walk through, follow-ups, feedback, switch (about 6 minutes):
+4. **Breakout rounds** in pairs or trios, using [feedback-checklist.md](feedback-checklist.md). The interviewer uses the [interviewer card](interviewer-cards/) for that round's exhibit, and opens only that one. One round = silent read, walk through, follow-ups, feedback, switch (about 6 minutes):
 
    | Round | Exhibit |
    |---|---|

@@ -6,6 +6,7 @@
 - **The candidate doesn't run the code** until the round is over. Then run it together and fill in `# Actual:` and `# Explanation:`.
 - **Line numbers match the slides.** The comment lines are at the bottom of each file so the code starts on line 1.
 - **Stuck?** Say what you know and your best guess. If you stall twice, the interviewer gives a hint and says so: "I'm giving you a hint: …"
+- **Interviewers:** the expected output, bug and hints for Exhibits A–C are in [../interviewer-cards/](../interviewer-cards/). Open only the card for the exhibit you're interviewing on.
 
 ## The files, in the order we use them
 

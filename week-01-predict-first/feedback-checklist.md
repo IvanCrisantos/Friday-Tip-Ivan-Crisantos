@@ -7,7 +7,7 @@ You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with
 | Role | Your job |
 |---|---|
 | **Candidate** | Answer the question asked, leading with the move it calls for (for "What does it print?", predict first). Don't run the code. |
-| **Interviewer** | Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and say so: "I'm giving you a hint: …" Interviewers note how much support you need, and the goal is to need none. |
+| **Interviewer** | Open the [interviewer card](interviewer-cards/) for your exhibit (expected output, bug, hints). Ask the questions below one at a time and wait for the full answer. Give a hint only after two stalls, and say so: "I'm giving you a hint: …" Interviewers note how much support you need, and the goal is to need none. |
 | **Observer (trios)** | Keep time (about 6 minutes), tick the checklist, then give one glow and one grow. |
 | **In a pair** | The interviewer also keeps time, ticks the checklist and gives the glow and grow. |
 
