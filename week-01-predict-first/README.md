@@ -74,6 +74,8 @@ All the code is in [exhibits/](exhibits/). Its README lists the files in the ord
 7. **Playbook:** in [../my-interview-playbook.md](../my-interview-playbook.md), add today's framework in your own words ("Match your first move to the question"), two phrases that worked for you, and one thing that helps when you're stuck.
 8. **Push** and submit your repo link in the LMS.
 
+Missed today, or didn't get a partner? See [Missed a session or didn't get a partner?](../README.md#missed-a-session-or-didnt-get-a-partner) in the main README. Grading is on completion: see [How each week is graded](../README.md#how-each-week-is-graded).
+
 ## You've practiced this in TIP
 
 | TIP session | Habit | Move |
