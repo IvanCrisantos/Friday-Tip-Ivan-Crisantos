@@ -22,6 +22,16 @@ You'll be in a pair or a trio. Two rounds: Exhibit A, then Exhibit B. Trios with
 
 These are follow-ups, not hints. A hint gives information that points toward the answer. A good hint points to a line or a value, never the answer: "I'm giving you a hint: what does that variable hold after the first pass?"
 
+## Hints by exhibit (only after two stalls)
+
+Give Hint 1 first. If they're still stuck, give Hint 2. Say it out loud every time and tally it below.
+
+| Exhibit | Hint 1 | Hint 2 |
+|---|---|---|
+| A: `count_passing` | "I'm giving you a hint: what is `i` on the first pass of the loop?" | "I'm giving you a hint: does a score of exactly 70 pass when the cutoff is 70?" |
+| B: `tally` | "I'm giving you a hint: what does the dictionary look like after the loop?" | "I'm giving you a hint: are `'ben'` and `'Ben'` the same key?" |
+| C: `Locker` | "I'm giving you a hint: how many times does the loop body run before the function returns?" | "I'm giving you a hint: what does `return` do when it runs inside a loop?" |
+
 ## Observer checklist
 
 - [ ] Said what the code is for in one sentence
