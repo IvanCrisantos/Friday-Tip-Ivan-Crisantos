@@ -12,12 +12,12 @@
 
 | File | When | Slide |
 |---|---|---|
-| `class_diagnosis_teams.py` | Diagnose together | 11–13 |
-| `class_practice_checkout.py` | Whole class practice | 15 |
-| `class_model_grade.py` | Model round, whole class | 22 |
-| `exhibit_a_count_passing.py` | Breakout round 1 | 23 |
-| `exhibit_b_tally.py` | Breakout round 2 | 24 |
-| `exhibit_c_lockers.py` | Trios with time left | 25 |
+| `class_diagnosis_teams.py` | Diagnose together | 12–14 |
+| `class_practice_checkout.py` | Whole class practice | 16 |
+| `class_model_grade.py` | Model round, whole class | 23 |
+| `exhibit_a_count_passing.py` | Breakout round 1 | 24 |
+| `exhibit_b_tally.py` | Breakout round 2 | 25 |
+| `exhibit_c_lockers.py` | Trios with time left | 26 |
 
 Run a file from this folder with `python3 <file name>`, for example:
 
