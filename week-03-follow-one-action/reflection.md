@@ -1,0 +1,77 @@
+# Week 3 Reflection: Technical Ownership: How It Works
+
+**Name:**
+**Date:** Friday 1/15
+**Breakout partners, first names:**
+
+Most of this gets done in class. Finish it before next Friday.
+
+## 1. The goal in my own words
+
+Yoodli scores **How It Works** as part of Technical Ownership. In one or two sentences, what does a 5 sound like?
+
+>
+
+## 2. Game tape: before and after
+
+| | |
+|---|---|
+| The question I replayed | |
+| My original answer, one or two sentences (from the transcript) | |
+| Score my partner gave it (1, 3 or 5) | |
+| The step that was missing | |
+| My redo, one or two sentences | |
+
+## 3. My map from Map it back
+
+Fill in the map for the action you walked through. Mark any step your mapper left blank.
+
+| Step | What I said |
+|---|---|
+| Trigger | |
+| Object | |
+| Method | |
+| Check | |
+| State change | |
+| "I" for | |
+
+## 4. Feedback I received
+
+They used the [feedback checklist](feedback-checklist.md#mappers-checklist).
+
+- **Glow** (You were strongest when…):
+- **Grow** (Next time, try…):
+
+## 5. Feedback I gave
+
+Use the [feedback checklist](feedback-checklist.md#giving-feedback) to name the behavior, not the person.
+
+One glow or grow I gave a classmate, and which step it was about:
+
+>
+
+## 6. The step I skip
+
+Check the step you skip most, then write one thing you'll do about it.
+
+- [ ] Trigger
+- [ ] Object
+- [ ] Method
+- [ ] Check
+- [ ] State change
+- [ ] Saying "I"
+
+>
+
+## 7. Self-check
+
+How would Yoodli score your **How It Works** right now?
+
+| Score | What Yoodli hears |
+|---|---|
+| 1 | Lists features only ("users can log in") |
+| 3 | Describes the main flow with gaps or hand-waving |
+| 5 | Walks through what happens step by step when a user acts, in their own words |
+
+**My score (1–5):**
+**Why:**
