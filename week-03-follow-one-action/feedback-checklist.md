@@ -11,7 +11,7 @@ Roles: **Candidate** and **Scorer**. A to Z by first name: the first person is t
 | 3. Score | Listen | Score it 1, 3 or 5 (below) and name the step that was missing |
 | 4. Redo | Answer the same question again with Follow One Action | One glow, one grow |
 
-Then switch. No recording? Answer "Walk me through what happens when…" about an action from the example list (a rider checks out a bike, a reader borrows a book, a shopper adds an item to a cart) cold, then redo it.
+Then switch. No recording, or didn't take the Mod 2 Yoodli? Answer "Walk me through what happens when…" about an action from an assignment or your Mod 1 project, or from the example list (a rider checks out a bike, a reader borrows a book, a shopper adds an item to a cart) cold, then redo it.
 
 | Score | What it sounds like |
 |---|---|

@@ -15,7 +15,7 @@ Framework: **Follow One Action** (Trigger, Object, Method, Check, State change).
 
 ## Breakouts
 
-1. **Replay and redo:** **2 per room**, about 12 minutes. Roles: **Candidate** and **Scorer** (A to Z by first name, then switch).
+1. **Replay and redo:** **2 per room**, about 12 minutes. Roles: **Candidate** and **Scorer** (A to Z by first name, then switch). Didn't take the Mod 2 Yoodli? Use an action from an assignment or your Mod 1 project, or the example action in the slides.
 2. **Map it back:** **new rooms of 3**, about 4 minutes a round. Roles: **Candidate**, **Interviewer**, **Mapper** (A to Z by first name, rotate each round).
 
 - [feedback-checklist.md](feedback-checklist.md)

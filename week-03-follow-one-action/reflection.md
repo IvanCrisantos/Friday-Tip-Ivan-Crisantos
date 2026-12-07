@@ -17,7 +17,7 @@ Yoodli scores **How It Works** and **Personal Contribution** as part of Technica
 
 ## 2. Replay and redo: before and after
 
-Use a Part B answer from your Mod 2 Assessment Day 2 Yoodli. No recording? Use your first try at an example action instead.
+Use a Part B answer from your Mod 2 Assessment Day 2 Yoodli. No recording, or didn't take it? Use your first try at an action from an assignment, your Mod 1 project or the example list.
 
 | | |
 |---|---|
