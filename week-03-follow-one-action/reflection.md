@@ -8,16 +8,21 @@ Most of this gets done in class. Finish it before you leave for break.
 
 ## 1. The goal in my own words
 
-Yoodli scores **How It Works** as part of Technical Ownership. In one or two sentences, what does a 5 sound like?
+Yoodli scores **How It Works** and **Personal Contribution** as part of Technical Ownership. In one or two sentences each, what does a 5 sound like?
+
+- **How It Works:**
+- **Personal Contribution:**
 
 >
 
 ## 2. Replay and redo: before and after
 
+Use a Part B answer from your Mod 2 Assessment Day 2 Yoodli. No recording? Use your first try at an example action instead.
+
 | | |
 |---|---|
-| The question I replayed | |
-| My original answer, one or two sentences (from the transcript) | |
+| The question I replayed (or the example action I picked) | |
+| My original answer, one or two sentences (from the transcript, or my first try) | |
 | Score my partner gave it (1, 3 or 5) | |
 | The step that was missing | |
 | My redo, one or two sentences | |
@@ -28,12 +33,13 @@ Fill in the map for the action you walked through. Mark any step your mapper lef
 
 | Step | What I said |
 |---|---|
+| The action (from a project I built, or the example list) | |
 | Trigger | |
 | Object | |
 | Method | |
 | Check | |
 | State change | |
-| "I" for | |
+| "I" for (own project only) | |
 
 ## 4. Feedback I received
 
@@ -65,7 +71,9 @@ Check the step you skip most, then write one thing you'll do about it.
 
 ## 7. Self-check
 
-How did you score your **How It Works** at the start of the session, and at the end?
+How did you score yourself at the start of the session, and at the end?
+
+**How It Works**
 
 | Score | What Yoodli hears |
 |---|---|
@@ -75,4 +83,16 @@ How did you score your **How It Works** at the start of the session, and at the 
 
 **At the start (1, 3 or 5):**
 **At the end (1, 3 or 5):**
+
+**Personal Contribution**
+
+| Score | What Yoodli hears |
+|---|---|
+| 1 | Says "we" throughout, or can't name what they wrote |
+| 3 | Names their part in general terms ("I did the backend") without specifics |
+| 5 | Uses "I" for specific pieces they wrote, and says what the starter code or teammates did |
+
+**At the start (1, 3 or 5):**
+**At the end (1, 3 or 5):**
+
 **What changed, or what's next:**

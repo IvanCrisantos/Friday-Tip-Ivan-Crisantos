@@ -4,6 +4,17 @@
 
 **Friday 12/18 · 60 minutes** · Slides: [Week03_Follow_One_Action.pdf](Week03_Follow_One_Action.pdf)
 
+## What you fill in
+
+| File | What to do | When |
+|---|---|---|
+| [reflection.md](reflection.md) | Your replay and redo (before and after), your map from Map it back, the feedback you got and gave, and your 1/3/5 for How It Works and Personal Contribution at the start and end | Before you leave for break |
+| [../my-interview-playbook.md](../my-interview-playbook.md) | Add Follow One Action in your own words, two phrases that worked, one thing that helps when you're stuck | Before you leave |
+| LMS | Commit, push and submit your repo link | Before you leave for break |
+| Feedback survey | The 1-minute survey linked on the last slide | Before you leave |
+
+Keep the [slides PDF](Week03_Follow_One_Action.pdf) open in breakouts: the example action, follow-ups and checklist are in it.
+
 ## Why this goal
 
 Every project deep dive, in a Yoodli or a partner interview, asks some version of "Walk me through what happens when…". Technical Ownership counted for 40% of your Mod 2 Assessment Day 2 Yoodli. Today you practice explaining how one action works, step by step, and saying "I" for what you wrote. You don't need your own project: an example action works for every activity.
@@ -81,7 +92,7 @@ No code or project needed. This is what Follow One Action sounds like:
    4. **Read back:** the mapper reads it back: "Here's what I heard…"
    5. **Fill gaps:** the interviewer asks about each blank. Switch.
 5. **Share out** back in the main room, and rate yourself again on both How It Works and Personal Contribution (1, 3 or 5).
-6. **Reflect:** fill in [reflection.md](reflection.md).
+6. **Reflect:** fill in [reflection.md](reflection.md) before you leave for break.
 7. **Playbook:** in [../my-interview-playbook.md](../my-interview-playbook.md), add Follow One Action in your own words, two phrases that worked, and one thing that helps when you're stuck.
 8. **Push**, submit your repo link in the LMS, and take the 1-minute feedback survey.
 

@@ -4,6 +4,17 @@
 
 **Friday 12/11 · 60 minutes** · Slides: [Week02_Explain_OOP_Out_Loud.pdf](Week02_Explain_OOP_Out_Loud.pdf)
 
+## What you fill in
+
+| File | What to do | When |
+|---|---|---|
+| [reflection.md](reflection.md) | Your round as the candidate, one concept redone with Say it, Show it, Why it, the feedback you got and gave, and your 1/3/5 at the start and end | Before Mon 12/14 |
+| [../my-interview-playbook.md](../my-interview-playbook.md) | Add Say it, Show it, Why it in your own words, two phrases that worked, one thing that helps when you're stuck | Before you leave |
+| LMS | Commit, push and submit your repo link | Before Mon 12/14 |
+| Feedback survey | The 1-minute survey linked on the last slide | Before you leave |
+
+Keep the [slides PDF](Week02_Explain_OOP_Out_Loud.pdf) open in breakouts: the concept questions and exhibits are in it.
+
 ## Why this goal
 
 Tuesday 12/15 is the Day 2 Yoodli of the Mod 2 assessment: **Part A (new)** asks you to explain fundamental concepts, **Part B** asks about your Day 1 project and **Part C** gives you code you haven't seen. Today is a dress rehearsal for all three, with the most time on Part A.
