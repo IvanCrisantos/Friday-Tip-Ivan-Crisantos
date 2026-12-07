@@ -24,4 +24,4 @@ Run a file from this folder with `python3 <file name>`, for example:
 python3 exhibit_a_playlist.py
 ```
 
-Each exhibit opens like Part C on Tuesday: "Tell me what this code does, and whether you see a bug." Say what it's for, then predict, then find the line. See [the framework](../README.md#match-your-first-move-to-the-part).
+Each exhibit opens like Part C on Tuesday: "Tell me what this code does, and whether you see a bug." Say what it's for, then predict, then find the line. See the "Match your first move" slide in the [deck PDF](../Week02_Explain_OOP_Out_Loud.pdf).
