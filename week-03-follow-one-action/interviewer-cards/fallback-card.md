@@ -1,6 +1,6 @@
-# Interviewer card: Fallback project
+# Interviewer card: Gym example action (in code)
 
-[exhibits/fallback_gym_checkin.py](../exhibits/fallback_gym_checkin.py) · **Only open this if you're the interviewer on the fallback.**
+[exhibits/fallback_gym_checkin.py](../exhibits/fallback_gym_checkin.py) · **Only open this if you're the interviewer on the gym example.**
 
 **Question:** "Walk me through what happens when Ana checks in."
 

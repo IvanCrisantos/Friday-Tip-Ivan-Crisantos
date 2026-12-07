@@ -12,7 +12,7 @@ Yoodli scores **How It Works** as part of Technical Ownership. In one or two sen
 
 >
 
-## 2. Game tape: before and after
+## 2. Replay and redo: before and after
 
 | | |
 |---|---|

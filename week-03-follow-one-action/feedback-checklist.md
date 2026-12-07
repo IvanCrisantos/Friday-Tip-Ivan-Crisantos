@@ -1,17 +1,17 @@
 # Week 3 Feedback Checklist
 
-## Breakout 1: Game tape review (2 per room)
+## Breakout 1: Replay and redo (2 per room)
 
-A to Z by first name: the first person is the Player first, then switch. The questions and fallback code are also in the [deck PDF](Week03_Follow_One_Action.pdf).
+A to Z by first name: the first person is the Player first, then switch. The questions and the example action are also in the [deck PDF](Week03_Follow_One_Action.pdf).
 
 | Step | Player | Partner |
 |---|---|---|
-| 1. Find it | Open your Mod 2 Day 2 Yoodli and find a Part B answer about how your project works | Wait, or find yours |
+| 1. Find it | Open your Mod 2 Assessment Day 2 Yoodli and find a Part B answer | Wait, or find yours |
 | 2. Replay | Read your answer out loud, word for word | Listen. Don't interrupt |
 | 3. Score | Listen | Score it 1, 3 or 5 (below) and name the step that was missing |
 | 4. Redo | Answer the same question again with Follow One Action | One glow, one grow |
 
-Then switch. No recording? Answer "Walk me through what happens when Ana checks in" about [the fallback](exhibits/fallback_gym_checkin.py) cold, then redo it.
+Then switch. No recording? Answer "Walk me through what happens when…" about an action from the example list (a rider checks out a bike, a reader borrows a book, a shopper adds an item to a cart) cold, then redo it.
 
 | Score | What it sounds like |
 |---|---|
@@ -25,7 +25,7 @@ Assign roles A to Z by first name: the first person is the candidate, the second
 
 | Role | Your job |
 |---|---|
-| **Candidate** | Pick one action in your Day 1 project and follow it, screen shared |
+| **Candidate** | Pick an action (from a project you built, or from the example list) and follow it out loud |
 | **Mapper** | Type the five steps in the breakout chat or a shared note as you hear them. Leave a blank for any step you didn't hear. Then read it back: "Here's what I heard…" |
 | **Interviewer** | Ask about each blank, one at a time (follow-ups below). Keep time (about 4 minutes) |
 | **In a pair** | The interviewer also maps |
@@ -59,7 +59,7 @@ A follow-up isn't a hint; it points at a step the candidate skipped. If they sta
 - [ ] **Method:** Named the method that runs
 - [ ] **Check:** Said what it verifies first, and what happens if it fails
 - [ ] **State change:** Said what's different after
-- [ ] Said "I" for the parts they wrote
+- [ ] Own project: Said "I" for the parts they wrote
 - [ ] Needed no follow-up, or picked the walk back up after one
 
 **Blanks on the map:** ___
