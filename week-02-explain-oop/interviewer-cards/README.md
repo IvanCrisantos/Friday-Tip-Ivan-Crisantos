@@ -1,6 +1,6 @@
 # Interviewer cards
 
-One card per breakout round. Each card has what both panelists need: listen-fors for the round's two concept cards, then the exhibit's expected output, bug, fix, test and two hints.
+One card per breakout round. Each card has what both panelists need: listen-fors for the round's two concept questions, then the exhibit's expected output, bug, fix, test and two hints.
 
 **Open a card only when you're a panelist for that round.** If you'll be the candidate on it, reading the card first takes away your practice. Wait until your round is over.
 

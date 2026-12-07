@@ -12,11 +12,11 @@
 
 | File | When | Slide |
 |---|---|---|
-| `class_diagnosis_books.py` | Diagnose together | 10–12 |
-| `class_practice_bank_account.py` | Whole class practice (one panel round) | 14 |
-| `exhibit_a_playlist.py` | Breakout round 1 | 22 |
-| `exhibit_b_thermostat.py` | Breakout round 2 | 23 |
-| `exhibit_c_tickets.py` | Breakout round 3 (trios, or pairs with time left) | 24 |
+| `class_diagnosis_books.py` | Diagnose together, Part C: find the class and the instances | 13 |
+| `class_practice_bank_account.py` | Whole class practice, Part C (Fellow 2) | 16 |
+| `exhibit_a_playlist.py` | Breakout round 1 | 24 |
+| `exhibit_b_thermostat.py` | Breakout round 2 | 25 |
+| `exhibit_c_tickets.py` | Breakout round 3 (trios, or pairs with time left) | 26 |
 
 Run a file from this folder with `python3 <file name>`, for example:
 

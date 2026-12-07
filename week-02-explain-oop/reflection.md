@@ -17,8 +17,8 @@ On Tuesday's Yoodli, Part A asks you to explain concepts. In one or two sentence
 | | |
 |---|---|
 | Round (1, 2 or 3) | |
-| Concept card I answered best, and my **Show it** example | |
-| Concept card I struggled with | |
+| Concept question I answered best, and my **Show it** example | |
+| Concept question I struggled with | |
 | Exhibit: what I predicted, before running it | |
 | What it actually printed | |
 | The bug: which line, and why | |
@@ -27,10 +27,10 @@ On Tuesday's Yoodli, Part A asks you to explain concepts. In one or two sentence
 
 ## 3. Redo one concept
 
-Pick the concept card you struggled with and answer it again, in writing, with all three steps.
+Pick the concept question you struggled with and answer it again, in writing, with all three steps.
 
 - **Say it:**
-- **Show it** (from code you wrote):
+- **Show it** (an example; from your project if you can):
 - **Why it:**
 
 ## 4. Feedback I received
@@ -50,13 +50,14 @@ One glow or grow I gave a classmate, and which move it was about (Say it, Show i
 
 ## 6. Self-check
 
-How would you score your concept answers right now?
+How did you score your concept answers at the start of the session, and at the end?
 
 | Score | What it sounds like |
 |---|---|
 | 1 | Recites a memorized phrase or can't say it |
-| 3 | Gives a correct definition, but no example from code and no reason it matters |
-| 5 | Says it in their own words, shows it in code they wrote, and says what breaks without it |
+| 3 | Gives a correct definition, but no example and no reason it matters |
+| 5 | Says it in their own words, gives an example, and says what breaks without it |
 
-**My score (1–5):**
-**Why:**
+**At the start (1, 3 or 5):**
+**At the end (1, 3 or 5):**
+**What changed, or what's next:**

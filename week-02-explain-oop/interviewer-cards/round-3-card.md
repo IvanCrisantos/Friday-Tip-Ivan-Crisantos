@@ -2,14 +2,14 @@
 
 [exhibits/exhibit_c_tickets.py](../exhibits/exhibit_c_tickets.py) · **Only open this if you're a panelist for Round 3.**
 
-## Panelist 1: Concepts
+## Panelist 1: Concepts (no code on screen)
 
-| Card | Listen for |
+| Question | Listen for |
 |---|---|
-| What does `super().__init__()` do in a subclass? | **Say it:** it runs the parent class's `__init__`, so the parent's attributes get set on this object too. **Show it:** a subclass they wrote. (Exhibit C's subclasses don't define `__init__`, so they inherit the parent's automatically.) **Why it:** without it, a subclass that defines its own `__init__` is missing the parent's attributes and crashes with an `AttributeError` later. |
-| What is polymorphism? | **Say it:** different classes answer the same method call in their own way. **Show it:** `ticket.price()` on line 19 gives a different answer for each ticket type. **Why it:** the loop doesn't need `if`/`isinstance` checks; adding a new ticket type means adding a class, not editing the loop. |
+| What does `super().__init__()` do in a subclass? | **Say it:** it runs the parent class's `__init__`, so the parent's attributes get set on this object too. **Show it:** an example, such as a `StudentMembership` subclass that adds a `school` attribute after calling `super().__init__(name)`, or a subclass from their project. **Why it:** without it, a subclass that defines its own `__init__` is missing the parent's attributes and crashes with an `AttributeError` later. |
+| What is polymorphism? | **Say it:** different classes answer the same method call in their own way. **Show it:** an example, such as a loop that calls `.price()` on regular, VIP and student tickets and gets a different answer from each. **Why it:** the loop doesn't need `if`/`isinstance` checks; adding a new ticket type means adding a class, not editing the loop. |
 
-**Concept hint (after two stalls):** "I'm giving you a hint: whose `__init__` does `super()` point to?" / "I'm giving you a hint: what does line 19 call for each ticket?"
+**Concept hint (after two stalls):** "I'm giving you a hint: whose `__init__` does `super()` point to?" / "I'm giving you a hint: what happens when objects of different classes get the same method call?"
 
 ## Panelist 2: Code, Exhibit C
 

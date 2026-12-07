@@ -19,7 +19,7 @@ Every project deep dive, in a Yoodli or a partner interview, asks some version o
 | Technical Decisions | Names a choice, the alternative and why (Week 4) |
 | Technical Challenge | Symptom, cause, fix and how they confirmed it (Week 5) |
 
-**Today's focus: How It Works**
+**Today's focus: How It Works.** Rate yourself now (1, 3 or 5) and again at the end of the session.
 
 | Score | What Yoodli hears |
 |---|---|
@@ -41,26 +41,26 @@ Pick one thing a user does and follow it through your code. These five steps hap
 
 It builds on PEDAC's "Hold on" (tip-1-9): what goes in (the trigger) and what comes out (the state change), for one action.
 
-**Say "I"** at each step you wrote: "I put `adopt` on `Shelter` because the shelter owns the pets." Day 1 came with starter code, so say "I wrote ___" for your part and "the starter code gave ___" for the rest.
+**Part B: Say "I"** at each step you wrote, because it's your project: "I put `adopt` on `Shelter` because the shelter owns the pets." Day 1 came with starter code, so say "I wrote ___" for your part and "the starter code gave ___" for the rest.
 
 **Follow-ups point to a step.** "Which class handles that?" means you skipped Object. "What if the input is wrong?" means you skipped Check. Answer that step, then keep walking. State change is the step people skip most.
 
 ## Today
 
-1. **Diagnose together:** [exhibits/class_diagnosis_shelter.py](exhibits/class_diagnosis_shelter.py)
-2. **Whole class practice:** two Fellows follow one action in their own Day 1 project (screen share); two Fellows give a glow and a grow; everyone else types the five steps in the chat.
-3. **Breakout 1: Game tape review** (pairs, about 12 minutes). Athletes watch game tape; hearing your exact words beats remembering them.
+1. **Diagnose together** on given code (so no "I" here): [exhibits/class_diagnosis_shelter.py](exhibits/class_diagnosis_shelter.py)
+2. **Whole class practice, Map it back together** (same steps as Breakout 2): two Fellows follow one action in their own Day 1 project (screen share), everyone else types the five steps in the chat, the instructor asks about one blank, and two Fellows give a glow and a grow.
+3. **Breakout 1: Game tape review** (**2 per room**, about 12 minutes; A to Z by first name goes first). Athletes watch game tape; hearing your exact words beats remembering them.
    1. **Find it:** open your Mod 2 Day 2 Yoodli at [app.yoodli.ai](https://app.yoodli.ai) and find a Part B answer about how your project works.
    2. **Replay:** read your answer out loud, word for word.
    3. **Score:** your partner scores it 1, 3 or 5 and names the missing step.
    4. **Redo:** answer again with Follow One Action, then one glow, one grow. Switch.
-4. **Breakout 2: Map it back** (trios, about 4 minutes each), using [feedback-checklist.md](feedback-checklist.md).
+4. **Breakout 2: Map it back** (**3 per room**, about 4 minutes each), using [feedback-checklist.md](feedback-checklist.md). Assign roles A to Z by first name: candidate, interviewer, mapper; rotate each round. Questions and the fallback code are also in the [deck PDF](Week03_Follow_One_Action.pdf).
    1. **Pick:** the candidate picks one action in their Day 1 project.
    2. **Walk:** the candidate follows it, screen shared.
    3. **Map:** the mapper types the five steps as they hear them, leaving a blank for any step they didn't hear.
    4. **Read back:** the mapper reads it back: "Here's what I heard…"
    5. **Fill gaps:** the interviewer asks about each blank. Switch.
-5. **Share out** back in the main room.
+5. **Share out** back in the main room, and rate yourself again (1, 3 or 5).
 6. **Reflect:** fill in [reflection.md](reflection.md).
 7. **Playbook:** in [../my-interview-playbook.md](../my-interview-playbook.md), add Follow One Action in your own words, two phrases that worked, and one thing that helps when you're stuck.
 8. **Push**, submit your repo link in the LMS, and take the 1-minute feedback survey.

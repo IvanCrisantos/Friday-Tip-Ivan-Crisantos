@@ -65,7 +65,7 @@ Check the step you skip most, then write one thing you'll do about it.
 
 ## 7. Self-check
 
-How would Yoodli score your **How It Works** right now?
+How did you score your **How It Works** at the start of the session, and at the end?
 
 | Score | What Yoodli hears |
 |---|---|
@@ -73,5 +73,6 @@ How would Yoodli score your **How It Works** right now?
 | 3 | Describes the main flow with gaps or hand-waving |
 | 5 | Walks through what happens step by step when a user acts, in their own words |
 
-**My score (1–5):**
-**Why:**
+**At the start (1, 3 or 5):**
+**At the end (1, 3 or 5):**
+**What changed, or what's next:**

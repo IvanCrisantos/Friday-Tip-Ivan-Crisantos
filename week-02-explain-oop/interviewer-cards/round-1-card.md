@@ -2,12 +2,12 @@
 
 [exhibits/exhibit_a_playlist.py](../exhibits/exhibit_a_playlist.py) · **Only open this if you're a panelist for Round 1.**
 
-## Panelist 1: Concepts
+## Panelist 1: Concepts (no code on screen)
 
-| Card | Listen for |
+| Question | Listen for |
 |---|---|
-| What does `__init__` do? | **Say it:** it runs once, automatically, when an object is created, and stores the starting values on `self`. **Show it:** a class they wrote, or line 4–5 here. **Why it:** every object starts with the attributes it needs, so other methods can rely on them. |
-| What's the difference between a class attribute and an instance attribute? | **Say it:** a class attribute is defined in the class body and shared by every object; an instance attribute is set on `self` (usually in `__init__`) and each object has its own. **Show it:** line 2 vs. line 5. **Why it:** shared data on the class means one object's change shows up in all of them. |
+| What does `__init__` do? | **Say it:** it runs once, automatically, when an object is created, and stores the starting values on `self`. **Show it:** an example, such as a `Book` class whose `__init__` sets `title` and `on_loan`, or a class from their project. **Why it:** every object starts with the attributes it needs, so other methods can rely on them. |
+| What's the difference between a class attribute and an instance attribute? | **Say it:** a class attribute is defined in the class body and shared by every object; an instance attribute is set on `self` (usually in `__init__`) and each object has its own. **Show it:** an example: `songs = []` in the class body is shared by every playlist; `self.songs = []` in `__init__` gives each playlist its own. **Why it:** shared data on the class means one object's change shows up in all of them. |
 
 **Concept hint (after two stalls):** "I'm giving you a hint: when does Python run `__init__`?" / "I'm giving you a hint: where does each one get created, on the class or on `self`?"
 

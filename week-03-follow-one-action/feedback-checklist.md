@@ -1,6 +1,8 @@
 # Week 3 Feedback Checklist
 
-## Breakout 1: Game tape review (pairs)
+## Breakout 1: Game tape review (2 per room)
+
+A to Z by first name: the first person is the Player first, then switch. The questions and fallback code are also in the [deck PDF](Week03_Follow_One_Action.pdf).
 
 | Step | Player | Partner |
 |---|---|---|
@@ -17,7 +19,9 @@ Then switch. No recording? Answer "Walk me through what happens when Ana checks 
 | 3 | Describes the main flow with gaps or hand-waving |
 | 5 | Walks through what happens step by step when a user acts, in their own words |
 
-## Breakout 2: Map it back (trios)
+## Breakout 2: Map it back (3 per room)
+
+Assign roles A to Z by first name: the first person is the candidate, the second is the interviewer, the third is the mapper. Rotate each round so everyone is the candidate once.
 
 | Role | Your job |
 |---|---|
