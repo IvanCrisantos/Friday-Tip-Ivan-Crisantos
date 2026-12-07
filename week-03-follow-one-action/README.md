@@ -2,7 +2,7 @@
 
 *Follow One Action*
 
-**Friday 1/15 · 60 minutes** · Slides: [Week03_Follow_One_Action.pdf](Week03_Follow_One_Action.pdf)
+**Friday 12/18 · 60 minutes** · Slides: [Week03_Follow_One_Action.pdf](Week03_Follow_One_Action.pdf)
 
 ## Why this goal
 

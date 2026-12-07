@@ -1,10 +1,10 @@
 # Week 3 Reflection: Technical Ownership: How It Works
 
 **Name:**
-**Date:** Friday 1/15
+**Date:** Friday 12/18
 **Breakout partners, first names:**
 
-Most of this gets done in class. Finish it before next Friday.
+Most of this gets done in class. Finish it before you leave for break.
 
 ## 1. The goal in my own words
 
