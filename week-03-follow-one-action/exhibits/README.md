@@ -8,7 +8,7 @@ This week you can follow an action from a project you built or from the example 
 | File | When | Slide |
 |---|---|---|
 | `class_diagnosis_shelter.py` | Diagnose together: "What happens when Ana adopts Mochi?" | 11–13 |
-| `fallback_gym_checkin.py` | Optional: the example action (a member checks in at the gym) in code | 23 |
+| `fallback_gym_checkin.py` | Optional: the example action (a member checks in at the gym) in code | 24 |
 
 Run a file from this folder with `python3 <file name>`, for example:
 

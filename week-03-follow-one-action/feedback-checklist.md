@@ -6,7 +6,7 @@ Roles: **Candidate** and **Scorer**. A to Z by first name: the first person is t
 
 | Step | Candidate | Scorer |
 |---|---|---|
-| 1. Find it | Open your Mod 2 Assessment Day 2 Yoodli and find a Part B answer | Wait, or find yours |
+| 1. Find it | Open your Mod 2 Assessment Day 2 Yoodli (the deck has a "How to find your Mod 2 Yoodli answer" slide) and find a Part B answer | Wait, or find yours |
 | 2. Replay | Read your answer out loud, word for word | Listen. Don't interrupt |
 | 3. Score | Listen | Score it 1, 3 or 5 (below) and name the step that was missing |
 | 4. Redo | Answer the same question again with Follow One Action | One glow, one grow |
