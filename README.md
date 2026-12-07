@@ -9,6 +9,8 @@ Each week you'll fill in that week's `reflection.md` in this repo to reflect on 
 | Week | Date | Goal we practice | Folder |
 |---|---|---|---|
 | 1 | Fri 12/4 | Python Fundamentals Reasoning: Traces & Predicts | [week-01-predict-first](week-01-predict-first/) |
+| 2 | Fri 12/11 | OOP & System Design Reasoning: Explain Concepts and Code | [week-02-explain-oop](week-02-explain-oop/) |
+| 3 | Fri 1/15 | Technical Ownership: How It Works | [week-03-follow-one-action](week-03-follow-one-action/) |
 
 A new week folder is added here each Friday. See [Get the new week](#get-the-new-week-every-friday) to bring it into your copy.
 
