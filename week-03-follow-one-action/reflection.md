@@ -23,7 +23,7 @@ Use a Part B answer from your Mod 2 Assessment Day 2 Yoodli. No recording? Use y
 |---|---|
 | The question I replayed (or the example action I picked) | |
 | My original answer, one or two sentences (from the transcript, or my first try) | |
-| Score my partner gave it (1, 3 or 5) | |
+| Score the Scorer gave it (1, 3 or 5) | |
 | The step that was missing | |
 | My redo, one or two sentences | |
 

@@ -80,12 +80,12 @@ No code or project needed. This is what Follow One Action sounds like:
 
 1. **Diagnose together** on given code (so no "I" here): [exhibits/class_diagnosis_shelter.py](exhibits/class_diagnosis_shelter.py)
 2. **Whole class practice, Map it back together** (same steps as Breakout 2): two Fellows follow one action (from a project they built, or from the example list), everyone else types the five steps in the chat, the instructor asks about one blank, and two Fellows give a glow and a grow.
-3. **Breakout 1: Replay and redo** (**2 per room**, about 12 minutes; A to Z by first name goes first). Hearing your exact words beats remembering them.
+3. **Breakout 1: Replay and redo** (**2 per room**, about 12 minutes). Roles: Candidate and Scorer; A to Z by first name, the Candidate goes first. Hearing your exact words beats remembering them.
    1. **Find it:** open your Mod 2 Assessment Day 2 Yoodli at [app.yoodli.ai](https://app.yoodli.ai) and find a Part B answer. No recording? Answer "Walk me through what happens when…" about an action from the example list, then redo it.
    2. **Replay:** read your answer out loud, word for word.
-   3. **Score:** your partner scores it 1, 3 or 5 and names the missing step.
+   3. **Score:** the Scorer scores it 1, 3 or 5 and names the missing step.
    4. **Redo:** answer again with Follow One Action, then one glow, one grow. Switch.
-4. **Breakout 2: Map it back** (**3 per room**, about 4 minutes each), using [feedback-checklist.md](feedback-checklist.md). Assign roles A to Z by first name: candidate, interviewer, mapper; rotate each round. Questions and the example action are also in the [deck PDF](Week03_Follow_One_Action.pdf).
+4. **Breakout 2: Map it back** (**new rooms of 3**, about 4 minutes each), using [feedback-checklist.md](feedback-checklist.md). Assign roles A to Z by first name: candidate, interviewer, mapper; rotate each round. Questions and the example action are also in the [deck PDF](Week03_Follow_One_Action.pdf).
    1. **Pick:** the candidate picks an action: from a project they built, or from the example list.
    2. **Walk:** the candidate follows it out loud, step by step.
    3. **Map:** the mapper types the five steps as they hear them, leaving a blank for any step they didn't hear.

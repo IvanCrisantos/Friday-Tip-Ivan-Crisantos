@@ -2,9 +2,9 @@
 
 ## Breakout 1: Replay and redo (2 per room)
 
-A to Z by first name: the first person is the Player first, then switch. The questions and the example action are also in the [deck PDF](Week03_Follow_One_Action.pdf).
+Roles: **Candidate** and **Scorer**. A to Z by first name: the first person is the Candidate first, then switch. The questions and the example action are also in the [deck PDF](Week03_Follow_One_Action.pdf).
 
-| Step | Player | Partner |
+| Step | Candidate | Scorer |
 |---|---|---|
 | 1. Find it | Open your Mod 2 Assessment Day 2 Yoodli and find a Part B answer | Wait, or find yours |
 | 2. Replay | Read your answer out loud, word for word | Listen. Don't interrupt |
